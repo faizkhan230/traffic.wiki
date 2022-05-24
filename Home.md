@@ -4,5 +4,3 @@
          }, 1000);
       </script>
 
-Web page redirects after 1 seconds.
-![](https://getfreejobsalertspk.com/wp-content/uploads/2022/05/fuytiu.gif)
